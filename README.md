@@ -53,6 +53,7 @@ equipment-tracker
 │ │ ├── EquipmentForm.js
 │ │ └── EquipmentTable.js
 │ └── package.json
+│
 └── README.md
  ## ▶️ How to Run the Project Locally
 
